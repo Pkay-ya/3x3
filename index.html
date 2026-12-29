@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10141e">
+  <meta name="description" content="Thư viện công thức Rubik tiếng Việt, nhận dạng OLL, PLL và luyện tập từng bước.">
+  <title>CubeAtlas — Thư viện công thức Rubik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="CubeAtlas trang chủ">
+        <svg viewBox="0 0 40 44" aria-hidden="true"><path fill="#c6f56a" d="M20 2 38 12 20 22 2 12Z"/><path fill="#8f72ff" d="M2 15 18 24 18 42 2 33Z"/><path fill="#5b84ff" d="M22 24 38 15 38 33 22 42Z"/></svg>
+        <span>Cube<span class="accent">Atlas</span><small>RUBIK KNOWLEDGE BASE</small></span>
+      </a>
+      <div class="side-label">KHÔNG GIAN HỌC</div>
+      <nav id="navigation" aria-label="Điều hướng chính"></nav>
+      <div class="side-bottom">
+        <div class="side-label">TIẾN ĐỘ CỦA BẠN</div>
+        <div class="progress-box"><div class="progress-line"><strong id="progressCount">0 / 0</strong><span id="progressPercent">0%</span></div><div class="track"><i id="progressBar"></i></div><p>Công thức đã đánh dấu học</p></div>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <button id="menuButton" class="icon-button menu-button" aria-label="Mở điều hướng">☰</button>
+        <div class="breadcrumb"><span>Thư viện</span><b>›</b><strong id="crumb">Tổng quan</strong></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Tìm công thức, ví dụ Sune..." autocomplete="off"><kbd>/</kbd></label>
+      </header>
+      <div class="content" id="content"></div>
+      <footer>CubeAtlas <span>·</span> Thư viện Rubik tiếng Việt <span>·</span> Lưu tiến độ trên thiết bị này</footer>
+    </main>
+  </div>
+  <dialog id="detail"><div id="detailBody"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="cases.js"></script>
+  <script src="cube.js"></script>
+  <script src="cube3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

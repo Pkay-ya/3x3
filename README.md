@@ -6,6 +6,9 @@ Thư viện công thức Rubik tiếng Việt, chạy bằng trình duyệt và 
 
 Mở **index.html** bằng Chrome, Edge hoặc Firefox. Giữ các tệp trong cùng thư mục.
 
+Quy ước màu 3D dùng vàng ở trên, xanh lá ở trước, cam bên phải và đỏ bên trái.
+Trắng ở dưới và xanh dương ở sau. Một số khối Rubik có sơ đồ màu khác.
+
 ## Nội dung
 
 - Ký hiệu xoay và hướng dẫn cơ bản cho 3×3.

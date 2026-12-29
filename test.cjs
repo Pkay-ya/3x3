@@ -3,6 +3,8 @@ const ctx={window:{}};
 vm.createContext(ctx);
 for(const file of ['cube.js','cube3d.js','cases.js'])vm.runInContext(fs.readFileSync(__dirname+'/'+file,'utf8'),ctx,{filename:file});
 const {Cube:C,CUBE_CASES:cases}=ctx.window;
+assert.equal(ctx.window.Cube3D.palette[1],'#ef9a48','Right face should be orange');
+assert.equal(ctx.window.Cube3D.palette[4],'#e96365','Left face should be red');
 for(const [yaw,pitch] of [[-35,27],[45,-35],[180,0],[0,80],[-120,-60]]){
   const svg=ctx.window.Cube3D.render(C.solved,yaw,pitch);
   assert(svg.includes('<polygon')&&!svg.includes('NaN')&&!svg.includes('undefined'),'Invalid 3D view');

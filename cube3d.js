@@ -1,6 +1,7 @@
 (() => {
   'use strict';
-  const palette=['#f6cf42','#e96365','#39ba83','#e8eaf0','#ef9a48','#5787e8'];
+  // Face order U, R, F, D, L, B. Yellow up and green front puts orange on R.
+  const palette=['#f6cf42','#ef9a48','#39ba83','#e8eaf0','#e96365','#5787e8'];
   const add=(a,b,k=1)=>a.map((v,i)=>v+b[i]*k);
   const dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
   function rotate(v,yaw,pitch){

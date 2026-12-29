@@ -2,7 +2,7 @@
   'use strict';
   const $=s=>document.querySelector(s);
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const colors={y:'#f6cf42',g:'#525b71',u:'#f6cf42',r:'#e96365',f:'#39ba83',d:'#e8eaf0',l:'#ef9a48',b:'#5787e8'};
+  const colors={y:'#f6cf42',g:'#525b71',u:'#f6cf42',r:'#ef9a48',f:'#39ba83',d:'#e8eaf0',l:'#e96365',b:'#5787e8'};
   const icons={
     home:'<path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/>',
     notation:'<path d="M4 5h16v14H4zM8 9h8M8 13h5"/>',
